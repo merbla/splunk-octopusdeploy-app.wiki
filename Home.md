@@ -1,6 +1,4 @@
-Welcome to the Octopus Deploy app for Splunk wiki!
-
-#Splunk Octopus Deploy App/Add On
+#Welcome to the Octopus Deploy app for Splunk wiki!
 
 A Splunk app to stream events from [Octopus Deploy](http://octopusdeploy.com/) to [Splunk](http://www.splunk.com/).
 
